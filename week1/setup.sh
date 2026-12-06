@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+set -e
+
+ip netns add ns1
+ip netns add router
+ip netns add ns2
+
+ip link add veth1 type veth peer name veth-r1
+ip link add veth2 type veth peer name veth-r2
+
+ip link set veth1 netns ns1
+ip link set veth-r1 netns router
+ip link set veth-r2 netns router
+ip link set veth2 netns ns2
+
+ip netns exec ns1 ip addr add 10.0.1.2/24 dev veth1
+ip netns exec router ip addr add 10.0.1.1/24 dev veth-r1
+ip netns exec router ip addr add 10.0.2.1/24 dev veth-r2
+ip netns exec ns2 ip addr add 10.0.2.2/24 dev veth2
+
+ip netns exec ns1 ip link set lo up
+ip netns exec ns1 ip link set veth1 up
+ip netns exec router ip link set lo up
+ip netns exec router ip link set veth-r1 up
+ip netns exec router ip link set veth-r2 up
+ip netns exec ns2 ip link set lo up
+ip netns exec ns2 ip link set veth2 up
+
+ip netns exec router sysctl -w net.ipv4.ip_forward=1 >/dev/null
+
+ip netns exec ns1 ip route add default via 10.0.1.1
+ip netns exec ns2 ip route add default via 10.0.2.1
+
+ip netns exec ns1 ping -c 3 10.0.2.2

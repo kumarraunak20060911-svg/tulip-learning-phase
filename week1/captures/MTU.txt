@@ -1,0 +1,15 @@
+=== Payload 1172 (DF set, MTU 1200, Routed) ===
+PING 10.0.2.2 (10.0.2.2) 1172(1200) bytes of data.
+1180 bytes from 10.0.2.2: icmp_seq=1 ttl=63 time=0.025 ms
+1180 bytes from 10.0.2.2: icmp_seq=2 ttl=63 time=0.084 ms
+
+--- 10.0.2.2 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1025ms
+rtt min/avg/max/mdev = 0.025/0.054/0.084/0.029 ms
+
+=== Payload 1173 (DF set, MTU 1200, Routed) ===
+PING 10.0.2.2 (10.0.2.2) 1173(1201) bytes of data.
+
+--- 10.0.2.2 ping statistics ---
+2 packets transmitted, 0 received, +2 errors, 100% packet loss, time 1008ms
+

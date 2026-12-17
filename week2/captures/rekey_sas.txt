@@ -1,0 +1,24 @@
+=== BEFORE REKEY ===
+net-to-net: #4, ESTABLISHED, IKEv2, d38208815019ba5b_i* 7cc716b3b3c58e41_r
+  local  'ns1@tulip.local' @ 10.0.1.2[4500]
+  remote 'ns2@tulip.local' @ 10.0.2.2[4500]
+  AES_CBC-256/HMAC_SHA2_256_128/PRF_HMAC_SHA2_256/MODP_2048
+  established 5s ago, rekeying in 13857s
+  tunnel: #2, reqid 1, INSTALLED, TUNNEL, ESP:AES_CBC-256/HMAC_SHA2_256_128
+    installed 5s ago, rekeying in 14s, expires in 17s
+    in  c1ef65d1,      0 bytes,     0 packets
+    out c2cbca5d,      0 bytes,     0 packets
+    local  10.0.1.0/24
+    remote 10.0.2.0/24
+=== AFTER REKEY ===
+net-to-net: #4, ESTABLISHED, IKEv2, d38208815019ba5b_i* 7cc716b3b3c58e41_r
+  local  'ns1@tulip.local' @ 10.0.1.2[4500]
+  remote 'ns2@tulip.local' @ 10.0.2.2[4500]
+  AES_CBC-256/HMAC_SHA2_256_128/PRF_HMAC_SHA2_256/MODP_2048
+  established 29s ago, rekeying in 13833s
+  tunnel: #3, reqid 1, INSTALLED, TUNNEL, ESP:AES_CBC-256/HMAC_SHA2_256_128/MODP_2048
+    installed 10s ago, rekeying in 8s, expires in 12s
+    in  c351cec3,    924 bytes,    11 packets,     0s ago
+    out ca2693c5,    924 bytes,    11 packets,     0s ago
+    local  10.0.1.0/24
+    remote 10.0.2.0/24

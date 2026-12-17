@@ -1,0 +1,11 @@
+net-to-net: #1, ESTABLISHED, IKEv2, af29fb5a93d41240_i* dca926932df910fd_r
+  local  'ns1@tulip.local' @ 10.0.1.2[4500]
+  remote 'ns2@tulip.local' @ 10.0.2.2[4500]
+  AES_CBC-256/HMAC_SHA2_256_128/PRF_HMAC_SHA2_256/MODP_2048
+  established 3s ago, rekeying in 13171s
+  tunnel: #1, reqid 1, INSTALLED, TUNNEL, ESP:AES_CBC-256/HMAC_SHA2_256_128
+    installed 3s ago, rekeying in 3313s, expires in 3957s
+    in  c72c223e,      0 bytes,     0 packets
+    out c1bbf953,      0 bytes,     0 packets
+    local  10.0.1.0/24
+    remote 10.0.2.0/24

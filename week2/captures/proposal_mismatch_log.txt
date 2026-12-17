@@ -1,0 +1,8 @@
+/var/log/strongswan-ns2/charon.log:Dec 17 04:15:30 04[CFG] received proposals: IKE:AES_CBC_128/HMAC_SHA1_96/PRF_HMAC_SHA1/MODP_1024
+/var/log/strongswan-ns2/charon.log:Dec 17 04:15:30 04[CFG] configured proposals: IKE:AES_CBC_256/HMAC_SHA2_256_128/PRF_HMAC_SHA2_256/MODP_2048
+/var/log/strongswan-ns2/charon.log:Dec 17 04:15:30 04[IKE] received proposals unacceptable
+/var/log/strongswan-ns2/charon.log:Dec 17 04:15:30 04[ENC] generating IKE_SA_INIT response 0 [ N(NO_PROP) ]
+/var/log/strongswan-ns2/charon.log:Dec 17 04:15:30 10[CFG] received proposals: IKE:AES_CBC_128/HMAC_SHA1_96/PRF_HMAC_SHA1/MODP_1024
+/var/log/strongswan-ns2/charon.log:Dec 17 04:15:30 10[CFG] configured proposals: IKE:AES_CBC_256/HMAC_SHA2_256_128/PRF_HMAC_SHA2_256/MODP_2048
+/var/log/strongswan-ns2/charon.log:Dec 17 04:15:30 10[IKE] received proposals unacceptable
+/var/log/strongswan-ns2/charon.log:Dec 17 04:15:30 10[ENC] generating IKE_SA_INIT response 0 [ N(NO_PROP) ]
